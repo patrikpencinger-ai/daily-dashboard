@@ -1,126 +1,126 @@
 {
   "meta": {
-    "version": "v2.54-auto",
-    "snapshot": "2026-11-29",
-    "refreshedAt": "2026-11-29T07:36:33+01:00"
+    "version": "v2.55-auto",
+    "snapshot": "2026-11-30",
+    "refreshedAt": "2026-11-30T06:36:31+01:00"
   },
   "num": {
     "kpis": {
-      "sessions": "5",
-      "totalTime": "5h 32m",
+      "sessions": "4",
+      "totalTime": "4h 25m",
       "volume": "33,666 kg",
-      "activeCals": "3,125"
+      "activeCals": "2,367"
     },
     "daily": {
       "type": [
-        "pool",
         "str",
         "pool",
         "str",
         "rest",
         "str",
+        "rest",
         "rest"
       ],
       "names": [
-        "Pool swim 2,225 m (10×100 + 10×50)",
         "Hack squat day — hack squat + accessories, 11,962 kg",
         "Pool swim 2,175 m (10×100 + 10×50)",
         "Deadlift day — barbell deadlift + accessories, 10,252 kg",
         "Rest day",
         "Front squat day — front squat + accessories, 11,452 kg",
+        "Rest day",
         "Rest day"
       ],
       "effort": [
-        39,
         33,
         45,
         34,
         null,
         22,
+        null,
         null
       ],
       "dur": [
-        67,
         69,
         69,
         69,
         null,
         58,
+        null,
         null
       ],
       "kcal": [
-        758,
         559,
         854,
         582,
         null,
         372,
+        null,
         null
       ],
       "vol": [
-        null,
         11962,
         null,
         10252,
         null,
         11452,
+        null,
         null
       ],
       "dist": [
-        2225,
         null,
         2175,
+        null,
         null,
         null,
         null,
         null
       ],
       "maxhr": [
-        154,
         142,
         157,
         151,
         103,
         146,
-        101
+        104,
+        89
       ],
       "avghr": [
-        123,
         110,
         132,
         112,
         65,
         98,
-        55
+        63,
+        56
       ],
       "rhr": [
-        54,
         55,
         54,
         55,
         53,
         53,
-        52
+        52,
+        54
       ]
     },
     "energy": {
       "edaily": [
-        647,
         654,
         705,
         536,
         108,
         347,
-        2
+        131,
+        0
       ],
       "eavg": [
-        428,
-        428,
-        428,
-        428,
-        428,
-        428,
-        428
+        354,
+        354,
+        354,
+        354,
+        354,
+        354,
+        354
       ],
       "eint": [
         null,
@@ -136,13 +136,13 @@
     "burn": {
       "bmr": 2414,
       "exnet": [
-        647,
         654,
         705,
         536,
         108,
         347,
-        2
+        131,
+        0
       ],
       "intake": [
         2000,
@@ -3388,81 +3388,81 @@
   },
   "text": {
     "en": {
-      "k1d": "5 sessions · 5/7 days active",
+      "k1d": "4 sessions · 4/7 days active",
       "k2d": "avg 66m per session",
-      "k3d": "3 gym sessions · 2 pool swims",
-      "k4d": "~428 kcal/day active · intake logged 0/7 days",
+      "k3d": "3 gym sessions · 1 swim",
+      "k4d": "~354 kcal/day active · intake logged 0/7 days",
       "days": [
-        "Mon 23",
         "Tue 24",
         "Wed 25",
         "Thu 26",
         "Fri 27",
         "Sat 28",
-        "Sun 29"
+        "Sun 29",
+        "Mon 30"
       ],
       "daysM": [
-        "M23",
         "T24",
         "W25",
         "T26",
         "F27",
         "S28",
-        "S29"
+        "S29",
+        "M30"
       ],
-      "eNote": "No day on this board carries a food log, so the chart plots the 2,000 kcal reference across all seven. Active burn averaged 428 kcal/day: Wednesday's swim peaked at 705 kcal, Tuesday's hack squat reached 654, Monday's swim 647, Thursday's deadlift 536 and Saturday's front squat 347, while Friday's rest day ran 108 kcal and today stands at 2 kcal so far.",
-      "bNote": "Net exercise = Garmin active calories, 2–705 kcal across the seven days; Garmin daily baseline 2,414. No day on this board has a measured intake, so every bar uses the 2,000 kcal placeholder and the balance column is a reference, not a reading.",
+      "eNote": "No day on this board carries a food log, so the chart plots the 2,000 kcal reference across all seven. Active burn averaged 354 kcal/day: Wednesday's swim peaked at 705 kcal, Tuesday's hack squat reached 654, Thursday's deadlift 536 and Saturday's front squat 347, while the rest days ran 108 kcal on Friday and 131 on Sunday, and today stands at 0 kcal so far.",
+      "bNote": "Net exercise = Garmin active calories, 0–705 kcal across the seven days; Garmin daily baseline 2,414. No day on this board has a measured intake, so every bar uses the 2,000 kcal placeholder and the balance column is a reference, not a reading.",
       "wNote": "The bridge still holds the last measured day, Thursday Sep 3: 1,845 kcal in, 2,414 basal, 688 net exercise, −1,257 kcal balance.",
-      "i1t": "Three lifts and two swims",
-      "i1": "Five sessions, 5h 32m, 3,125 session kcal: pool swims Monday and Wednesday, hack squat Tuesday, barbell deadlift Thursday and front squat Saturday; Friday and today so far are rest days. Work tonnage was 31,986 kg against 28,896 kg in the seven days to Nov 22, an ACWR of 1.01.",
+      "i1t": "Three lifts and one swim",
+      "i1": "Four sessions, 4h 25m, 2,367 session kcal: hack squat Tuesday, pool swim Wednesday, barbell deadlift Thursday and front squat Saturday; Friday, Sunday and today so far are rest days. Work tonnage was 31,986 kg against 28,896 kg in the seven days to Nov 23, an ACWR of 1.01.",
       "i2t": "Swim: 2:36 per 100 m",
-      "i2": "Wednesday's 10×100 + 10×50 covered 2,175 m in 87 lengths at 2:36 per 100 m, average HR 132, peak 157, against 2:28 per 100 m and a 154 peak on the same set on Monday. Next in the swim rotation is the N4×4, best recent pace 2:25 per 100 m on Oct 5.",
+      "i2": "Wednesday's 10×100 + 10×50 covered 2,175 m in 87 lengths at 2:36 per 100 m, average HR 132, peak 157, against 2:28 per 100 m and a 154 peak on the same set on Nov 23. Next in the swim rotation is the N4×4, best recent pace 2:25 per 100 m on Oct 5.",
       "i3t": "Front squat up to 90 kg × 8",
       "i3": "Latest top sets: front squat 90 kg × 8 on Nov 28, up from 80 kg × 8 on Nov 21 (+12.5%); barbell deadlift 120 kg × 8 on Nov 26, level with Nov 19; hack squat 140 kg × 10 on Nov 17, down from 180 kg × 15 on Nov 9 (−22.2%).",
-      "i4t": "Recovery: score 88, 8h 04m",
-      "i4": "Last night ran 8h 04m with 16 minutes awake, 49 minutes of deep and 113 of REM after a 22:46 lights-out and a 07:06 wake, scoring 88, up 11 from the night before; HRV 51 against a 40.6 28-day baseline and RHR 52 against 55.3. Three of the last seven recorded nights landed under seven hours, 3.38 h short in total.",
+      "i4t": "Recovery: score 89, 8h 05m",
+      "i4": "Last night ran 8h 05m with 19 minutes awake, 58 minutes of deep and 121 of REM after a 22:06 lights-out and a 06:30 wake, scoring 89, up 1 from the night before; HRV 54 against a 41.3 28-day baseline and RHR 54 against 55.2. Three of the last seven recorded nights landed under seven hours, 3.38 h short in total.",
       "today": "Next 72h vs plan",
-      "rec": "Work tonnage over the last seven days is 31,986 kg against 28,896 kg in the seven days to Nov 22, with the 28-day chronic load at 31,823 kg a week — an ACWR of 1.01, up from 0.91. The flag is the front-squat top set: 80 kg × 8 on Nov 21 became 90 kg × 8 on Nov 28, a 12.5% load jump in seven days. Next session: N4×4 swim, 2,200 m, holding 2:25 per 100 m — the best N4×4 pace, swum on Oct 5. Fuel is the lever: 0 of 7 days on this board carry a food log, and today is a rest day at 2 kcal active so far — log it against the 1,750 kcal / 180 g protein / 111 g carb rest-day target.",
-      "foot": "Data: 2026-11-23 → 2026-11-29 · Garmin fenix 8 via the Garmin Connect API + Hevy",
+      "rec": "Work tonnage over the last seven days is 31,986 kg against 28,896 kg in the seven days to Nov 23, with the 28-day chronic load at 31,823 kg a week — an ACWR of 1.01, up from 0.91. The flag is the front-squat top set: 80 kg × 8 on Nov 21 became 90 kg × 8 on Nov 28, a 12.5% load jump in seven days. Next session: N4×4 swim, 2,200 m, holding 2:25 per 100 m — the best N4×4 pace, swum on Oct 5. Fuel is the lever: 0 of 7 days on this board carry a food log, and today is a rest day at 0 kcal active so far — log it against the 1,750 kcal / 180 g protein / 111 g carb rest-day target.",
+      "foot": "Data: 2026-11-24 → 2026-11-30 · Garmin fenix 8 via the Garmin Connect API + Hevy",
       "foot2": "ACWR 1.01 on 31,986 kg acute vs 31,823 kg chronic work tonnage · front squat 90 kg × 8 on Nov 28, +12.5% on Nov 21 · barbell deadlift 120 kg × 8 on Nov 26, level with Nov 19 · hack squat 140 kg × 10 on Nov 17, −22.2% on Nov 9 · last swim 10×100 + 10×50 at 2:36 per 100 m on Nov 25"
     },
     "hr": {
-      "k1d": "5 treninga · 5/7 aktivnih dana",
+      "k1d": "4 treninga · 4/7 aktivnih dana",
       "k2d": "prosj. 66m po treningu",
-      "k3d": "3 teretane · 2 plivanja u bazenu",
-      "k4d": "~428 kcal/dan aktivno · unos zabilježen 0/7 dana",
+      "k3d": "3 teretane · 1 plivanje",
+      "k4d": "~354 kcal/dan aktivno · unos zabilježen 0/7 dana",
       "days": [
-        "Pon 23",
         "Uto 24",
         "Sri 25",
         "Čet 26",
         "Pet 27",
         "Sub 28",
-        "Ned 29"
+        "Ned 29",
+        "Pon 30"
       ],
       "daysM": [
-        "P23",
         "U24",
         "S25",
         "Č26",
         "P27",
         "S28",
-        "N29"
+        "N29",
+        "P30"
       ],
-      "eNote": "Nijedan dan na ovoj ploči nema zapis hrane, pa graf kroz svih sedam crta referentnih 2.000 kcal. Aktivna potrošnja prosječno je 428 kcal/dan: srijeda s plivanjem dosegla je vrh od 705 kcal, utorak s hack čučnjem 654, ponedjeljak s plivanjem 647, četvrtak s mrtvim dizanjem 536, a subota s prednjim čučnjem 347, dok je petak odmora bio 108 kcal, a današnji dan zasad stoji na 2 kcal.",
-      "bNote": "Neto trening = Garmin aktivne kalorije, 2–705 kcal kroz sedam dana; Garminova dnevna osnova 2.414. Nijedan dan na ovoj ploči nema izmjeren unos, pa svaki stupac koristi rezervnih 2.000 kcal, a stupac bilance je referenca, a ne očitanje.",
+      "eNote": "Nijedan dan na ovoj ploči nema zapis hrane, pa graf kroz svih sedam crta referentnih 2.000 kcal. Aktivna potrošnja prosječno je 354 kcal/dan: srijeda s plivanjem dosegla je vrh od 705 kcal, utorak s hack čučnjem 654, četvrtak s mrtvim dizanjem 536, a subota s prednjim čučnjem 347, dok su dani odmora bili 108 kcal u petak i 131 u nedjelju, a današnji dan zasad stoji na 0 kcal.",
+      "bNote": "Neto trening = Garmin aktivne kalorije, 0–705 kcal kroz sedam dana; Garminova dnevna osnova 2.414. Nijedan dan na ovoj ploči nema izmjeren unos, pa svaki stupac koristi rezervnih 2.000 kcal, a stupac bilance je referenca, a ne očitanje.",
       "wNote": "Most još drži zadnji izmjereni dan, četvrtak 3.9.: 1.845 kcal unosa, 2.414 bazal, 688 neto treninga, −1.257 kcal bilance.",
-      "i1t": "Tri dizanja i dva plivanja",
-      "i1": "Pet treninga, 5h 32m, 3.125 kcal treninga: plivanje u bazenu u ponedjeljak i srijedu, hack čučanj u utorak, mrtvo dizanje sa šipkom u četvrtak i prednji čučanj u subotu; petak i današnji dan zasad su dani odmora. Radna tonaža bila je 31.986 kg naspram 28.896 kg u sedam dana do 22.11., ACWR 1,01.",
+      "i1t": "Tri dizanja i jedno plivanje",
+      "i1": "Četiri treninga, 4h 25m, 2.367 kcal treninga: hack čučanj u utorak, plivanje u bazenu u srijedu, mrtvo dizanje sa šipkom u četvrtak i prednji čučanj u subotu; petak, nedjelja i današnji dan zasad su dani odmora. Radna tonaža bila je 31.986 kg naspram 28.896 kg u sedam dana do 23.11., ACWR 1,01.",
       "i2t": "Plivanje: 2:36 po 100 m",
-      "i2": "Set 10×100 + 10×50 u srijedu pokrio je 2.175 m u 87 dužina uz 2:36 po 100 m, prosječni puls 132, vrh 157, naspram 2:28 po 100 m i vrha 154 na istom setu u ponedjeljak. Sljedeći u rotaciji plivanja je N4×4, najbolji nedavni tempo 2:25 po 100 m dana 5.10.",
+      "i2": "Set 10×100 + 10×50 u srijedu pokrio je 2.175 m u 87 dužina uz 2:36 po 100 m, prosječni puls 132, vrh 157, naspram 2:28 po 100 m i vrha 154 na istom setu 23.11. Sljedeći u rotaciji plivanja je N4×4, najbolji nedavni tempo 2:25 po 100 m dana 5.10.",
       "i3t": "Prednji čučanj na 90 kg × 8",
       "i3": "Zadnje najteže serije: prednji čučanj 90 kg × 8 dana 28.11., više od 80 kg × 8 dana 21.11. (+12,5%); mrtvo dizanje sa šipkom 120 kg × 8 dana 26.11., jednako kao 19.11.; hack čučanj 140 kg × 10 dana 17.11., niže od 180 kg × 15 dana 9.11. (−22,2%).",
-      "i4t": "Oporavak: ocjena 88, 8h 04m",
-      "i4": "Sinoćnji san trajao je 8h 04m uz 16 minuta budnosti, 49 minuta dubokog i 113 minuta REM-a, nakon gašenja svjetla u 22:46 i buđenja u 07:06, uz ocjenu 88, 11 više nego prethodne noći; HRV 51 naspram 28-dnevne osnove od 40,6 i RHR 52 naspram 55,3. Tri od zadnjih sedam zabilježenih noći bile su ispod sedam sati, ukupno 3,38 h manjka.",
+      "i4t": "Oporavak: ocjena 89, 8h 05m",
+      "i4": "Sinoćnji san trajao je 8h 05m uz 19 minuta budnosti, 58 minuta dubokog i 121 minutu REM-a, nakon gašenja svjetla u 22:06 i buđenja u 06:30, uz ocjenu 89, 1 više nego prethodne noći; HRV 54 naspram 28-dnevne osnove od 41,3 i RHR 54 naspram 55,2. Tri od zadnjih sedam zabilježenih noći bile su ispod sedam sati, ukupno 3,38 h manjka.",
       "today": "Sljedeća 72h vs plan",
-      "rec": "Radna tonaža u zadnjih sedam dana iznosi 31.986 kg naspram 28.896 kg u sedam dana do 22.11., a 28-dnevno kronično opterećenje je 31.823 kg tjedno — ACWR 1,01, više od 0,91. Upozorenje je najteža serija prednjeg čučnja: 80 kg × 8 dana 21.11. postalo je 90 kg × 8 dana 28.11., skok opterećenja od 12,5% u sedam dana. Sljedeći trening: plivanje N4×4, 2.200 m, uz 2:25 po 100 m — najbolji tempo na N4×4, plivan 5.10. Poluga je prehrana: 0 od 7 dana na ovoj ploči ima zapis hrane, a danas je dan odmora sa zasad 2 kcal aktivne potrošnje — zabilježi ga uz cilj za dan odmora od 1.750 kcal / 180 g proteina / 111 g ugljikohidrata.",
-      "foot": "Podaci: 23.11. → 29.11.2026. · Garmin fenix 8 putem Garmin Connect API-ja + Hevy",
+      "rec": "Radna tonaža u zadnjih sedam dana iznosi 31.986 kg naspram 28.896 kg u sedam dana do 23.11., a 28-dnevno kronično opterećenje je 31.823 kg tjedno — ACWR 1,01, više od 0,91. Upozorenje je najteža serija prednjeg čučnja: 80 kg × 8 dana 21.11. postalo je 90 kg × 8 dana 28.11., skok opterećenja od 12,5% u sedam dana. Sljedeći trening: plivanje N4×4, 2.200 m, uz 2:25 po 100 m — najbolji tempo na N4×4, plivan 5.10. Poluga je prehrana: 0 od 7 dana na ovoj ploči ima zapis hrane, a danas je dan odmora sa zasad 0 kcal aktivne potrošnje — zabilježi ga uz cilj za dan odmora od 1.750 kcal / 180 g proteina / 111 g ugljikohidrata.",
+      "foot": "Podaci: 24.11. → 30.11.2026. · Garmin fenix 8 putem Garmin Connect API-ja + Hevy",
       "foot2": "ACWR 1,01 uz akutnih 31.986 kg naspram kroničnih 31.823 kg radne tonaže · prednji čučanj 90 kg × 8 dana 28.11., +12,5% na 21.11. · mrtvo dizanje sa šipkom 120 kg × 8 dana 26.11., jednako kao 19.11. · hack čučanj 140 kg × 10 dana 17.11., −22,2% na 9.11. · zadnje plivanje 10×100 + 10×50 uz 2:36 po 100 m dana 25.11."
     }
   }
