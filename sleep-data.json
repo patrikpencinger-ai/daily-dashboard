@@ -1,135 +1,135 @@
 {
   "meta": {
-    "version": "v2.49-auto",
-    "snapshot": "2026-12-01",
-    "refreshedAt": "2026-12-01T07:06:48+01:00",
-    "footEn": "Data snapshot: 2026-12-01 · Garmin fenix 8 via the Garmin Connect API · the last-night panel shows the Mon→Tue night (wake date 2026-12-01); the 7-day charts show the seven most recent recorded nights, labelled by the evening they began, Tue 24 through Mon 30.",
-    "footHr": "Podaci: 1.12.2026. · Garmin fenix 8 putem Garmin Connect API-ja · panel sinoćnje noći prikazuje noć pon→uto (datum buđenja 1.12.2026.); grafovi od 7 dana prikazuju sedam najnovijih zabilježenih noći, označenih večeri u kojoj su počele, uto 24. do pon 30."
+    "version": "v2.50-auto",
+    "snapshot": "2026-12-02",
+    "refreshedAt": "2026-12-02T06:36:10+01:00",
+    "footEn": "Data snapshot: 2026-12-02 · Garmin fenix 8 via the Garmin Connect API · the last-night panel shows the Tue→Wed night (wake date 2026-12-02); the 7-day charts show the seven most recent recorded nights, labelled by the evening they began, Wed 25 through Tue 1.",
+    "footHr": "Podaci: 2.12.2026. · Garmin fenix 8 putem Garmin Connect API-ja · panel sinoćnje noći prikazuje noć uto→sri (datum buđenja 2.12.2026.); grafovi od 7 dana prikazuju sedam najnovijih zabilježenih noći, označenih večeri u kojoj su počele, sri 25. do uto 1."
   },
   "num": {
     "lastNight": {
-      "score": 86,
-      "durationLabel": "7h 11m",
-      "bedWake": "23:01 → 06:32",
-      "rhr": 55,
-      "hrv": 39,
-      "readiness": 87,
-      "deepMin": 66,
-      "lightMin": 254,
-      "remMin": 111,
+      "score": 61,
+      "durationLabel": "4h 51m",
+      "bedWake": "01:07 → 06:18",
+      "rhr": 58,
+      "hrv": 31,
+      "readiness": 59,
+      "deepMin": 39,
+      "lightMin": 213,
+      "remMin": 39,
       "awakeMin": 20
     },
     "week": {
       "deep": [
-        1.85,
         1.77,
         1.8,
         1.0,
         0.82,
         0.97,
-        1.1
+        1.1,
+        0.65
       ],
       "light": [
-        4.03,
         3.58,
         3.87,
         4.28,
         5.37,
         5.1,
-        4.23
+        4.23,
+        3.55
       ],
       "rem": [
-        2.4,
         1.32,
         1.98,
         0.9,
         1.88,
         2.02,
-        1.85
+        1.85,
+        0.65
       ],
       "awake": [
-        0.15,
         0.2,
         0.13,
         0.38,
         0.27,
         0.32,
+        0.33,
         0.33
       ],
       "scores": [
-        82,
         83,
         97,
         77,
         88,
         89,
-        86
+        86,
+        61
       ],
       "hrv": [
-        35,
         37,
         39,
         41,
         51,
         54,
-        39
+        39,
+        31
       ],
       "rhr": [
-        54,
         55,
         53,
         53,
         52,
         54,
-        55
+        55,
+        58
       ],
       "hrvAvg": 42
     },
     "sleepWake": {
       "bed": [
-        -1.92,
         -1.05,
         -1.52,
         -0.37,
         -1.23,
         -1.9,
-        -0.98
+        -0.98,
+        1.12
       ],
       "wake": [
-        6.52,
         5.82,
         6.27,
         6.2,
         7.1,
         6.5,
-        6.53
+        6.53,
+        6.3
       ],
       "bedL": [
-        "22:05",
         "22:57",
         "22:29",
         "23:38",
         "22:46",
         "22:06",
-        "23:01"
+        "23:01",
+        "01:07"
       ],
       "wakeL": [
-        "06:31",
         "05:49",
         "06:16",
         "06:12",
         "07:06",
         "06:30",
-        "06:32"
+        "06:32",
+        "06:18"
       ],
       "dur": [
-        "8h17",
         "6h40",
         "7h39",
         "6h11",
         "8h04",
         "8h05",
-        "7h11"
+        "7h11",
+        "4h51"
       ]
     },
     "trend": [
@@ -1734,71 +1734,80 @@
         "durH": 7.18,
         "deepH": 1.1,
         "awakeMin": 20
+      },
+      {
+        "d": "2026-12-02",
+        "rhr": 58,
+        "hrv": 31,
+        "score": 61,
+        "durH": 4.85,
+        "deepH": 0.65,
+        "awakeMin": 20
       }
     ]
   },
   "text": {
     "en": {
       "daysFull": [
-        "Tue 24",
         "Wed 25",
         "Thu 26",
         "Fri 27",
         "Sat 28",
         "Sun 29",
-        "Mon 30"
+        "Mon 30",
+        "Tue 1"
       ],
       "daysShort": [
-        "T24",
         "W25",
         "T26",
         "F27",
         "S28",
         "S29",
-        "M30"
+        "M30",
+        "T1"
       ],
-      "scoreWord": "score 86",
-      "c1d": "−3 vs the last recorded night (89) · good",
-      "c2d": "−16m vs 7-night avg (7h 27m)",
-      "c3d": "+1 vs the last recorded night (54) · +1 vs the 7-night avg (54)",
-      "c4d": "−15 vs the last recorded night (54) · −3 vs the 7-night avg (42)",
-      "c5l": "Good",
+      "scoreWord": "score 61",
+      "c1d": "−25 vs the last recorded night (86) · fair",
+      "c2d": "−2h 06m vs 7-night avg (6h 57m)",
+      "c3d": "+3 vs the last recorded night (55) · +4 vs the 7-night avg (54)",
+      "c4d": "−8 vs the last recorded night (39) · −11 vs the 7-night avg (42)",
+      "c5l": "Poor",
       "c5d": "computed from sleep, HRV, RHR, stress & recent load",
       "havg": "HRV 7d avg 42",
-      "today": "Mon→Tue night: 7h 11m, 20 min awake",
-      "badge": "Score 86 on 7h 11m · HRV 39 · RHR 55",
-      "rec": "Last night ran 7h 11m, level with the 7.17 h 28-day baseline, and scored 86 against 80.0; RHR 55 sat on its 55.1 baseline while HRV 39 sat 2.2 below its 41.2. The flag is the front-squat top set: 80 kg × 8 on Nov 21 became 90 kg × 8 on Nov 28, a 12.5% load jump in seven days. Next session: N4×4 swim, 2,200 m, holding 2:25 per 100 m — the best N4×4 pace, swum on Oct 5. Lights-out is the lever: last night began at 23:01 and ran 7h 11m, the four nights over 7.5 h this week all began at 22:46 or earlier, and the two under seven hours began at 22:57 and 23:38 — lights out by 22:45 tonight."
+      "today": "Tue→Wed night: 4h 51m, 20 min awake",
+      "badge": "Score 61 on 4h 51m · HRV 31 · RHR 58",
+      "rec": "Last night ran 4h 51m, 2.25 h under the 7.1 h 28-day baseline, and scored 61 against 80.5; RHR 58 sat 2.9 above its 55.1 baseline while HRV 31 sat 10.0 below its 41.0. The flag is the front-squat top set: 80 kg × 8 on Nov 21 became 90 kg × 8 on Nov 28, a 12.5% load jump in seven days. Next session: N4×4 swim, 2,200 m, holding 2:25 per 100 m — the best N4×4 pace, swum on Oct 5. Lights-out is the lever: last night began at 01:07 and ran 4h 51m, while the three nights over 7.5 h this week all began at 22:46 or earlier, and three of the last seven nights fell under seven hours, 3.3 h short in total — lights out by 22:45 tonight."
     },
     "hr": {
       "daysFull": [
-        "Uto 24",
         "Sri 25",
         "Čet 26",
         "Pet 27",
         "Sub 28",
         "Ned 29",
-        "Pon 30"
+        "Pon 30",
+        "Uto 1"
       ],
       "daysShort": [
-        "U24",
         "S25",
         "Č26",
         "P27",
         "S28",
         "N29",
-        "P30"
+        "P30",
+        "U1"
       ],
-      "scoreWord": "ocjena 86",
-      "c1d": "−3 vs zadnja zabilježena noć (89) · dobra",
-      "c2d": "−16m vs prosjek 7 noći (7h 27m)",
-      "c3d": "+1 vs zadnja zabilježena noć (54) · +1 vs prosjek 7 noći (54)",
-      "c4d": "−15 vs zadnja zabilježena noć (54) · −3 vs prosjek 7 noći (42)",
-      "c5l": "Dobra",
+      "scoreWord": "ocjena 61",
+      "c1d": "−25 vs zadnja zabilježena noć (86) · osrednja",
+      "c2d": "−2h 06m vs prosjek 7 noći (6h 57m)",
+      "c3d": "+3 vs zadnja zabilježena noć (55) · +4 vs prosjek 7 noći (54)",
+      "c4d": "−8 vs zadnja zabilježena noć (39) · −11 vs prosjek 7 noći (42)",
+      "c5l": "Loša",
       "c5d": "izračunato iz sna, HRV-a, RHR-a, stresa i opterećenja",
       "havg": "HRV 7d prosjek 42",
-      "today": "Noć pon→uto: 7h 11m, 20 min budan",
-      "badge": "Ocjena 86 uz 7h 11m · HRV 39 · RHR 55",
-      "rec": "Sinoćnji san trajao je 7h 11m, jednako 28-dnevnoj osnovi od 7,17 h, uz ocjenu 86 naspram 80,0; RHR 55 bio je na osnovi od 55,1, a HRV 39 bio je 2,2 ispod osnove od 41,2. Upozorenje je najteža serija prednjeg čučnja: 80 kg × 8 dana 21.11. postalo je 90 kg × 8 dana 28.11., skok opterećenja od 12,5% u sedam dana. Sljedeći trening: plivanje N4×4, 2.200 m, uz 2:25 po 100 m — najbolji tempo na N4×4, plivan 5.10. Poluga je gašenje svjetla: sinoćnja noć počela je u 23:01 i trajala 7h 11m, sve četiri noći dulje od 7,5 h ovog tjedna počele su u 22:46 ili ranije, a dvije ispod sedam sati u 22:57 i 23:38 — večeras gašenje svjetla do 22:45."
+      "today": "Noć uto→sri: 4h 51m, 20 min budan",
+      "badge": "Ocjena 61 uz 4h 51m · HRV 31 · RHR 58",
+      "rec": "Sinoćnji san trajao je 4h 51m, 2,25 h ispod 28-dnevne osnove od 7,1 h, uz ocjenu 61 naspram 80,5; RHR 58 bio je 2,9 iznad osnove od 55,1, a HRV 31 bio je 10,0 ispod osnove od 41,0. Upozorenje je najteža serija prednjeg čučnja: 80 kg × 8 dana 21.11. postalo je 90 kg × 8 dana 28.11., skok opterećenja od 12,5% u sedam dana. Sljedeći trening: plivanje N4×4, 2.200 m, uz 2:25 po 100 m — najbolji tempo na N4×4, plivan 5.10. Poluga je gašenje svjetla: sinoćnja noć počela je u 01:07 i trajala 4h 51m, dok su sve tri noći dulje od 7,5 h ovog tjedna počele u 22:46 ili ranije, a tri od zadnjih sedam noći bile su ispod sedam sati, ukupno 3,3 h manjka — večeras gašenje svjetla do 22:45."
     }
   }
 }
